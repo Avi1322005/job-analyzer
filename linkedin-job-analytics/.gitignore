@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.streamlit/
+temp_uploaded_jobs.csv
+*.log
+.env

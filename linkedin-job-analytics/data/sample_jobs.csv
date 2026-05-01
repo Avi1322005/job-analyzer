@@ -1,0 +1,11 @@
+job_title,company,location,job_description,experience_level,salary,posted_date
+Data Analyst,TechCorp,Bangalore,"We are looking for a Data Analyst with strong SQL, Python, and Excel skills. Experience with Tableau is a plus.",Entry Level,600000,2026-04-25
+Senior Data Scientist,AI Solutions,New York,"Seeking an experienced Data Scientist. Must know Python, Machine Learning, Deep Learning, and AWS. Good communication skills required.",Senior,150000,2026-04-20
+Frontend Developer,WebWorks,Remote,"Looking for a JavaScript and React developer. Experience with Node.js and REST API integration is preferred.",Mid Level,90000,2026-04-28
+Backend Engineer,DataSystems,Bangalore,"Strong backend engineer needed. Requirements: Java, PostgreSQL, Docker, and REST API design.",Mid Level,1200000,2026-04-29
+Business Intelligence Analyst,Finance Plus,London,"Seeking a BI Analyst. Essential skills: SQL, Power BI, Excel, and Data Visualization. Statistics background preferred.",Entry Level,50000,2026-04-26
+Machine Learning Engineer,DeepMind,London,"Join our core team. Python, C++, Deep Learning, and Statistics. Knowledge of Git is required.",Senior,180000,2026-04-22
+Full Stack Developer,StartUp Inc,San Francisco,"Exciting full stack role. React, Node.js, MongoDB, JavaScript. Git experience is a must.",Mid Level,130000,2026-04-30
+Data Engineer,CloudNet,Remote,"We need a data engineer with Python, SQL, PostgreSQL, and AWS experience. Building robust data pipelines.",Mid Level,110000,2026-04-15
+Junior Data Analyst,Retail Giant,New York,"Great opportunity for a Junior Analyst. Excel, Data Analysis, and SQL required. Good communication.",Entry Level,65000,2026-04-27
+AI Researcher,University Tech,Boston,"Research role requiring Statistics, Machine Learning, Python, and Data Analysis.",Senior,110000,2026-04-18
